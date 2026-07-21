@@ -1,0 +1,22 @@
+# Logs
+logs/
+*.log
+
+# Retrieval cache
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Env / secrets
+.env
+*.env
+.envrc
+
+# Editor / OS
+.DS_Store
